@@ -1,0 +1,1 @@
+{\n  \"name\": \"e-commerce-server\",\n  \"version\": \"1.0.0\",\n  \"description\": \"E-commerce server using Express and CORS\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"start\": \"node index.js\"\n  },\n  \"dependencies\": {\n    \"express\": \"^4.17.1\",\n    \"cors\": \"^2.8.5\"\n  }\n}
